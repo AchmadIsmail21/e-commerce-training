@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|solutionrelative:src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|solutionrelative:src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Product.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Entities\\Product.cs",
@@ -43,7 +43,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Category.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Entities\\Category.cs",
@@ -51,12 +51,11 @@
               "RelativeToolTip": "src\\ECommerce.Domain\\Entities\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T07:18:35.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T07:18:35.047Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Common\\BaseEntity.cs",
@@ -64,18 +63,17 @@
               "RelativeToolTip": "src\\ECommerce.Domain\\Common\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T06:33:19.809Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-02T06:33:19.809Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.API\\Program.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.API\\Program.cs",
               "ToolTip": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.API\\Program.cs",
               "RelativeToolTip": "src\\ECommerce.API\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAIBJwB8AAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T06:20:07.5Z",
               "EditorCaption": ""
