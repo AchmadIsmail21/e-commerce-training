@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\ECommerce.Domain",
+    "\\src\\ECommerce.Domain\\Common",
+    "\\tests"
+  ],
+  "SelectedNode": "\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
+  "PreviewInSolutionExplorer": false
+}
