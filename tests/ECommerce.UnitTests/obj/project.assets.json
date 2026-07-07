@@ -948,23 +948,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\821547\\.nuget\\packages\\": {},
+    "C:\\Users\\achma\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\tests\\ECommerce.UnitTests\\ECommerce.UnitTests.csproj",
+      "projectUniqueName": "F:\\Belajar\\dotnet-project\\e-commerce-training\\tests\\ECommerce.UnitTests\\ECommerce.UnitTests.csproj",
       "projectName": "ECommerce.UnitTests",
-      "projectPath": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\tests\\ECommerce.UnitTests\\ECommerce.UnitTests.csproj",
-      "packagesPath": "C:\\Users\\821547\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\tests\\ECommerce.UnitTests\\obj\\",
+      "projectPath": "F:\\Belajar\\dotnet-project\\e-commerce-training\\tests\\ECommerce.UnitTests\\ECommerce.UnitTests.csproj",
+      "packagesPath": "C:\\Users\\achma\\.nuget\\packages\\",
+      "outputPath": "F:\\Belajar\\dotnet-project\\e-commerce-training\\tests\\ECommerce.UnitTests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\821547\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\achma\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -980,8 +980,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Application\\ECommerce.Application.csproj": {
-              "projectPath": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Application\\ECommerce.Application.csproj"
+            "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Application\\ECommerce.Application.csproj": {
+              "projectPath": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Application\\ECommerce.Application.csproj"
             }
           }
         }

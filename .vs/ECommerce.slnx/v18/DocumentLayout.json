@@ -1,21 +1,25 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\",
+  "WorkspaceRootPath": "F:\\Belajar\\dotnet-project\\e-commerce-training\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A105F07D-E555-0938-5B71-03935E061C40}|src\\ECommerce.Infrastructure\\ECommerce.Infrastructure.csproj|f:\\belajar\\dotnet-project\\e-commerce-training\\src\\ecommerce.infrastructure\\persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A105F07D-E555-0938-5B71-03935E061C40}|src\\ECommerce.Infrastructure\\ECommerce.Infrastructure.csproj|solutionrelative:src\\ecommerce.infrastructure\\persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|f:\\belajar\\dotnet-project\\e-commerce-training\\src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3606858-6E83-6E41-72A8-03FEB43CEED8}|src\\ECommerce.API\\ECommerce.API.csproj|solutionrelative:src\\ecommerce.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|f:\\belajar\\dotnet-project\\e-commerce-training\\src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|f:\\belajar\\dotnet-project\\e-commerce-training\\src\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|c:\\users\\821547\\documents\\belajar\\netcore\\ecommerce\\src\\ecommerce.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|f:\\belajar\\dotnet-project\\e-commerce-training\\src\\ecommerce.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE24AD3-68C8-627F-70AB-BF01DBDA893D}|src\\ECommerce.Domain\\ECommerce.Domain.csproj|solutionrelative:src\\ecommerce.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,28 +30,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Entities\\Product.cs",
-              "ToolTip": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Product.cs",
-              "RelativeToolTip": "src\\ECommerce.Domain\\Entities\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Infrastructure\\Persistence\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\ECommerce.Infrastructure\\Persistence\\Context\\AppDbContext.cs",
+              "ToolTip": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Infrastructure\\Persistence\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "src\\ECommerce.Infrastructure\\Persistence\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T07:19:51.274Z",
+              "WhenOpened": "2026-07-07T09:53:21.289Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Entities\\Product.cs",
+              "ToolTip": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "src\\ECommerce.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T07:19:51.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Category.cs",
+              "DocumentMoniker": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Entities\\Category.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Entities\\Category.cs",
-              "ToolTip": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Entities\\Category.cs",
+              "ToolTip": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Entities\\Category.cs",
               "RelativeToolTip": "src\\ECommerce.Domain\\Entities\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -55,11 +75,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
+              "DocumentMoniker": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.Domain\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.Domain\\Common\\BaseEntity.cs",
               "RelativeToolTip": "src\\ECommerce.Domain\\Common\\BaseEntity.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -67,13 +87,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.API\\Program.cs",
+              "DocumentMoniker": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.API\\Program.cs",
               "RelativeDocumentMoniker": "src\\ECommerce.API\\Program.cs",
-              "ToolTip": "C:\\Users\\821547\\Documents\\Belajar\\NetCore\\ECommerce\\src\\ECommerce.API\\Program.cs",
+              "ToolTip": "F:\\Belajar\\dotnet-project\\e-commerce-training\\src\\ECommerce.API\\Program.cs",
               "RelativeToolTip": "src\\ECommerce.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-02T06:20:07.5Z",
               "EditorCaption": ""
