@@ -242,7 +242,6 @@ F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\staticwebassets.development.json
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\swae.build.ex.cache
-F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\ECommerc.203F780B.Up2Date
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\ECommerce.API.dll
 F:\Belajar\dotnet-project\e-commerce-training\src\ECommerce.API\obj\Debug\net10.0\refint\ECommerce.API.dll
